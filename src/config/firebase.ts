@@ -6,12 +6,12 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Platform } from 'react-native';
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDHjqySNPa8DuN2PTJse0sP5hivrBkXdVg",
-  authDomain: "studio-2795277953-5413f.firebaseapp.com",
-  projectId: "studio-2795277953-5413f",
-  storageBucket: "studio-2795277953-5413f.firebasestorage.app",
-  messagingSenderId: "333265949296",
-  appId: "1:333265949296:web:a5c73b7204377836869ab5"
+  apiKey: process.env.EXPO_PUBLIC_FIREBASE_API_KEY || "",
+  authDomain: process.env.EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN || "studio-2795277953-5413f.firebaseapp.com",
+  projectId: process.env.EXPO_PUBLIC_FIREBASE_PROJECT_ID || "studio-2795277953-5413f",
+  storageBucket: process.env.EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET || "studio-2795277953-5413f.firebasestorage.app",
+  messagingSenderId: process.env.EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID || "333265949296",
+  appId: process.env.EXPO_PUBLIC_FIREBASE_APP_ID || "1:333265949296:web:a5c73b7204377836869ab5"
 };
 
 // Initialize Firebase App

@@ -10,7 +10,7 @@
     "ios": {
       "icon": "./assets/images/icon.png",
       "config": {
-        "googleMapsApiKey": "AIzaSyA1ipJRmTQxgJF1b69633H4AV9m3d1UxgY"
+        "googleMapsApiKey": ""
       }
     },
     "android": {
@@ -22,7 +22,7 @@
       },
       "config": {
         "googleMaps": {
-          "apiKey": "AIzaSyA1ipJRmTQxgJF1b69633H4AV9m3d1UxgY"
+          "apiKey": ""
         }
       },
       "predictiveBackGestureEnabled": false,
